@@ -1,0 +1,23 @@
+{
+    "project": "Nombre-de-tu-SaaS",
+    "authMode": "oauth",
+    "orchestrator": {
+        "model": "claude-4-6-opus",
+        "role": "CTO & Architect",
+        "customInstructions": "Coordina basándote en '.claudecode/custom-instructions.md'. Tu prioridad es la coherencia entre el diseño UI y la lógica Backend."
+    },
+    "workers": [
+        {
+            "id": "ui-expert",
+            "model": "claude-4-6-sonnet",
+            "role": "Lead Designer",
+            "customInstructions": "Usa las skills en '.claudecode/skills/'. Aplica 'ui-ux-pro-max' para el flujo y 'frontend-design' para el código React."
+        },
+        {
+            "id": "logic-dev",
+            "model": "claude-4-6-sonnet",
+            "role": "Fullstack Engineer",
+            "customInstructions": "Implementa la lógica siguiendo los estándares de 'everything-claude'."
+        }
+    ]
+}
